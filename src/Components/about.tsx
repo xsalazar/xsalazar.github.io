@@ -2,7 +2,6 @@ import {
   Business,
   ContactPage,
   GitHub,
-  LinkedIn,
   LocationOn,
   MailOutlined,
 } from "@mui/icons-material";
@@ -20,7 +19,6 @@ type AboutMetadata = {
   location: string;
   githubUsername: string;
   includeResume: boolean;
-  linkedInUsername: string;
   name: string;
   organization: string;
   profilePictureUrl: string;
@@ -35,7 +33,6 @@ export default function About() {
     location: "Portland, OR",
     githubUsername: "xsalazar",
     includeResume: false,
-    linkedInUsername: "xsalazar",
     name: "Xavier Salazar",
     organization: "Grafana",
     profilePictureUrl: "https://avatars.githubusercontent.com/u/14851080?v=4",
@@ -197,31 +194,6 @@ export default function About() {
               rel="noopener"
             >
               GitHub
-            </Link>
-          </Stack>
-        </Grid>
-
-        {/* LinkedIn Link */}
-        <Grid
-          size={{ xs: 6, sm: 12 }}
-          sx={{
-            display: "flex",
-            alignItems: "center",
-            paddingBottom: "10px",
-          }}
-        >
-          <Stack direction="row" spacing={1}>
-            <LinkedIn
-              fontSize="small"
-              sx={{ display: "block", margin: "auto" }}
-            />
-            <Link
-              variant="body2"
-              href={`https://www.linkedin.com/in/${aboutMetadata.linkedInUsername}`}
-              target="_blank"
-              rel="noopener"
-            >
-              LinkedIn
             </Link>
           </Stack>
         </Grid>
